@@ -1,73 +1,104 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Yuvan Internet Point — Login</title>
-<meta name="description" content="Yuvan Internet Point & Mobile Hub — Login & Signup">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuvan Internet Point & Mobile Hub</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-<div class="wrap">
-  <header class="top">
-    <div class="logo">YI</div>
-    <div class="brand">
-      <h1>Yuvan Internet Point & Mobile Hub</h1>
-      <div class="tag">Deals | Repairs | Services | Trust since 2018</div>
+  <header class="header">
+    <div class="logo-box">
+      <div class="logo">YI</div>
+      <div class="title">
+        <h2>Yuvan Internet Point & Mobile Hub</h2>
+        <p>Deals | Repairs | Services | Trust since 2018</p>
+      </div>
     </div>
   </header>
 
-  <main class="main">
-    <section class="promo card">
+  <main class="main-container">
+    <section class="welcome-section">
       <h2>Welcome</h2>
-      <p class="muted">Book products, request repairs, view daily offers and track service status — all in one place.</p>
-
-      <div class="grid">
-        <div class="mini card">
-          <strong>Daily Offers</strong>
-          <div id="offersList" class="small muted">Offers will show after login.</div>
+      <p>
+        Book products, request repairs, view daily offers and track service
+        status — all in one place.
+      </p>
+      <div class="features">
+        <div class="feature-box">
+          <h4>Daily Offers</h4>
+          <p>Offers will show after login.</p>
         </div>
-        <div class="mini card">
-          <strong>Service Tracking</strong>
-          <div class="small muted">Track repairs with a tracking ID after login.</div>
+        <div class="feature-box">
+          <h4>Service Tracking</h4>
+          <p>Track repairs with a tracking ID after login.</p>
         </div>
-        <div class="mini card">
-          <strong>Product Booking</strong>
-          <div class="small muted">Book available stock directly from your dashboard.</div>
+        <div class="feature-box">
+          <h4>Product Booking</h4>
+          <p>Book available stock directly from your dashboard.</p>
         </div>
       </div>
     </section>
 
-    <aside class="auth card">
-      <div id="loginBox">
+    <section class="login-section">
+      <div class="login-box">
         <h3>Login</h3>
-        <label>Email</label><input id="lg_email" type="email" placeholder="you@example.com">
-        <label>Password</label><input id="lg_pass" type="password" placeholder="password">
-        <div class="row">
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        />
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        />
+        <div class="login-buttons">
           <button onclick="doLogin()">Login</button>
-          <button class="ghost" onclick="showSignup()">Sign up</button>
+          <button onclick="showSignup()">Sign up</button>
         </div>
-        <div id="loginError" class="error hidden"></div>
+        <p class="help-text">Need help? Call +91 7404441442</p>
       </div>
 
-      <div id="signupBox" class="hidden">
-        <h3>Create account</h3>
-        <label>Full name</label><input id="su_name" placeholder="Your name">
-        <label>Email</label><input id="su_email" type="email" placeholder="you@example.com">
-        <label>Password</label><input id="su_pass" type="password" placeholder="choose a password">
-        <div class="row">
-          <button onclick="doSignup()">Create</button>
-          <button class="ghost" onclick="showLogin()">Back</button>
+      <div class="signup-box hidden" id="signupBox">
+        <h3>Sign Up</h3>
+        <input
+          type="text"
+          id="signupName"
+          placeholder="Full Name"
+          required
+        />
+        <input
+          type="email"
+          id="signupEmail"
+          placeholder="Email"
+          required
+        />
+        <input
+          type="password"
+          id="signupPassword"
+          placeholder="Password"
+          required
+        />
+        <select id="signupRole">
+          <option value="customer">Customer</option>
+          <option value="admin">Admin</option>
+        </select>
+        <div class="signup-buttons">
+          <button onclick="doSignup()">Create Account</button>
+          <button onclick="showLogin()">Back to Login</button>
         </div>
-        <div id="signupError" class="error hidden"></div>
       </div>
-
-      <div class="muted small center">Need help? Call +91 7404441442</div>
-    </aside>
+    </section>
   </main>
 
-  <footer>© Yuvan Internet Point & Mobile Hub</footer>
-</div>
-<script src="script.js"></script>
+  <footer class="footer">
+    <p>© Yuvan Internet Point & Mobile Hub</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
