@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Dashboard — Yuvan</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">YI</div>
+    <div class="brand">
+      <h1>Yuvan Internet Point & Mobile Hub</h1>
+      <div class="tag">Deals | Repairs | Services | Trust since 2018</div>
+    </div>
+    <div class="right"><button onclick="logout()">Logout</button></div>
+  </header>
+
+  <main class="main dash">
+    <section class="card">
+      <h2>Your Dashboard</h2>
+      <div id="custEmail" class="muted small"></div>
+      <div class="grid">
+        <div class="mini card">
+          <strong>Pending Balance</strong>
+          <div id="pendingBalance" class="small muted">Loading...</div>
+          <div style="margin-top:8px"><button id="payPending" onclick="payPending()">Pay Now</button></div>
+        </div>
+        <div class="mini card">
+          <strong>Book Product</strong>
+          <div class="small muted">Choose a product and quantity in the admin updated list.</div>
+          <div style="margin-top:8px"><button onclick="showBooking()">Book Product</button></div>
+        </div>
+        <div class="mini card">
+          <strong>Track Service</strong>
+          <input id="trackId" placeholder="Enter tracking ID"><div style="margin-top:8px"><button onclick="doTrack()">Track</button></div>
+          <div id="trackRes" class="small muted"></div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:14px">Your Bills</h3>
+      <div id="billsList" class="small muted">Loading bills...</div>
+    </section>
+
+    <aside class="card">
+      <h4>Daily Offers</h4>
+      <div id="offersBox" class="small muted">Loading...</div>
+      <h4 style="margin-top:12px">Actions</h4>
+      <div><button onclick="refreshData()">Refresh</button></div>
+    </aside>
+  </main>
+  <footer>© Yuvan Internet Point & Mobile Hub</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

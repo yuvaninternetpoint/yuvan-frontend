@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Yuvan Internet Point — Login</title>
+<meta name="description" content="Yuvan Internet Point & Mobile Hub — Login & Signup">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">YI</div>
+    <div class="brand">
+      <h1>Yuvan Internet Point & Mobile Hub</h1>
+      <div class="tag">Deals | Repairs | Services | Trust since 2018</div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="promo card">
+      <h2>Welcome</h2>
+      <p class="muted">Book products, request repairs, view daily offers and track service status — all in one place.</p>
+
+      <div class="grid">
+        <div class="mini card">
+          <strong>Daily Offers</strong>
+          <div id="offersList" class="small muted">Offers will show after login.</div>
+        </div>
+        <div class="mini card">
+          <strong>Service Tracking</strong>
+          <div class="small muted">Track repairs with a tracking ID after login.</div>
+        </div>
+        <div class="mini card">
+          <strong>Product Booking</strong>
+          <div class="small muted">Book available stock directly from your dashboard.</div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="auth card">
+      <div id="loginBox">
+        <h3>Login</h3>
+        <label>Email</label><input id="lg_email" type="email" placeholder="you@example.com">
+        <label>Password</label><input id="lg_pass" type="password" placeholder="password">
+        <div class="row">
+          <button onclick="doLogin()">Login</button>
+          <button class="ghost" onclick="showSignup()">Sign up</button>
+        </div>
+        <div id="loginError" class="error hidden"></div>
+      </div>
+
+      <div id="signupBox" class="hidden">
+        <h3>Create account</h3>
+        <label>Full name</label><input id="su_name" placeholder="Your name">
+        <label>Email</label><input id="su_email" type="email" placeholder="you@example.com">
+        <label>Password</label><input id="su_pass" type="password" placeholder="choose a password">
+        <div class="row">
+          <button onclick="doSignup()">Create</button>
+          <button class="ghost" onclick="showLogin()">Back</button>
+        </div>
+        <div id="signupError" class="error hidden"></div>
+      </div>
+
+      <div class="muted small center">Need help? Call +91 7404441442</div>
+    </aside>
+  </main>
+
+  <footer>© Yuvan Internet Point & Mobile Hub</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
